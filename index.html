@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Joshua · AI &amp; Data Analyst</title>
+<meta name="description" content="Joshua Vanbawihumhim, IT student in Berlin and aspiring AI & data analyst. Machine learning, data analysis, databases and apps.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* VOICE: confident, clean, dark. IDEA: a creator's showreel, but for data and code.
+   PICTURE: cut-out portrait in front of a giant gradient name. COLOUR: #0C0C0C, steel gradient, one magenta-violet pill.
+   TYPE: Kanit, very heavy display + light body. LAYOUT: hero, scrolling strip, about, white skills list, stacked project cards. */
+:root{color-scheme:dark;--bg:#0C0C0C;--ink:#D7E2EA;--line:rgba(215,226,234,.18)}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{background:var(--bg)}body{background:transparent}
+html{scroll-behavior:smooth}
+body{font-family:'Kanit',sans-serif;color:var(--ink);overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+img{display:block}
+.hero-heading{background:linear-gradient(180deg,#646973 0%,#BBCCD7 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.big{font-weight:900;text-transform:uppercase;line-height:1;letter-spacing:-.02em;font-size:clamp(3rem,12vw,160px);text-align:center}
+.fade{opacity:0;transform:translate(var(--x,0px),var(--y,30px));transition:opacity var(--d,.7s) cubic-bezier(.25,.1,.25,1) var(--delay,0s),transform var(--d,.7s) cubic-bezier(.25,.1,.25,1) var(--delay,0s)}
+.fade.in{opacity:1;transform:none}
+.btn-contact{display:inline-block;border-radius:999px;color:#fff;font-weight:500;text-transform:uppercase;letter-spacing:.2em;white-space:nowrap;
+  background:linear-gradient(123deg,#18011F 7%,#B600A8 37%,#7621B0 72%,#BE4C00 100%);
+  box-shadow:0 4px 4px rgba(181,1,167,.25),4px 4px 12px #7721B1 inset;outline:2px solid #fff;outline-offset:-3px;
+  padding:.8rem 2rem;font-size:.75rem;transition:transform .2s,filter .2s}
+.btn-contact:hover{transform:translateY(-2px);filter:brightness(1.12)}
+.btn-ghost{display:inline-flex;align-items:center;gap:8px;border-radius:999px;border:2px solid var(--ink);color:var(--ink);font-weight:500;text-transform:uppercase;letter-spacing:.18em;white-space:nowrap;padding:.7rem 1.6rem;font-size:.8rem;transition:background .2s}
+.btn-ghost:hover{background:rgba(215,226,234,.1)}
+.btn-ghost svg{width:16px;height:16px}
+@media(min-width:640px){.btn-contact{padding:.9rem 2.5rem;font-size:.875rem}.btn-ghost{padding:.85rem 2rem;font-size:.9rem}}
+@media(min-width:768px){.btn-contact{padding:1rem 3rem;font-size:1rem}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.fade{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<!-- ============ SMOKE BACKGROUND ============ -->
+<style>
+.smoke{position:fixed;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:#08080c}
+.smoke i{position:absolute;border-radius:50%;filter:blur(70px);mix-blend-mode:screen;will-change:transform}
+.smoke .s1{width:70vmax;height:55vmax;left:-20vmax;top:-15vmax;background:radial-gradient(closest-side,rgba(150,12,30,.75),rgba(150,12,30,0));animation:drift1 34s ease-in-out infinite alternate}
+.smoke .s2{width:75vmax;height:60vmax;right:-25vmax;bottom:-20vmax;background:radial-gradient(closest-side,rgba(20,40,120,.8),rgba(20,40,120,0));animation:drift2 40s ease-in-out infinite alternate}
+.smoke .s3{width:55vmax;height:30vmax;left:25vw;top:30vh;background:radial-gradient(closest-side,rgba(110,8,40,.55),rgba(110,8,40,0));animation:drift3 28s ease-in-out infinite alternate}
+.smoke .s4{width:60vmax;height:28vmax;left:-10vw;bottom:5vh;background:radial-gradient(closest-side,rgba(12,28,85,.7),rgba(12,28,85,0));animation:drift4 46s ease-in-out infinite alternate}
+.smoke .s5{width:40vmax;height:18vmax;right:5vw;top:10vh;background:radial-gradient(closest-side,rgba(190,30,45,.35),rgba(190,30,45,0));animation:drift5 31s ease-in-out infinite alternate}
+.smoke .s6{width:45vmax;height:20vmax;left:35vw;bottom:-5vh;background:radial-gradient(closest-side,rgba(40,70,170,.35),rgba(40,70,170,0));animation:drift1 52s ease-in-out infinite alternate-reverse}
+.smoke::before{content:"";position:absolute;inset:-50%;opacity:.22;mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='400' height='400'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.012' numOctaves='4' seed='7'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 1.4 -.35'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size:800px 800px;animation:wisp 90s linear infinite}
+.smoke::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(8,8,12,0) 30%,rgba(8,8,12,.7) 100%)}
+@keyframes drift1{0%{transform:translate(0,0) rotate(0) scale(1)}50%{transform:translate(18vw,12vh) rotate(25deg) scale(1.15)}100%{transform:translate(8vw,30vh) rotate(-10deg) scale(.95)}}
+@keyframes drift2{0%{transform:translate(0,0) rotate(0) scale(1)}50%{transform:translate(-20vw,-15vh) rotate(-30deg) scale(1.1)}100%{transform:translate(-8vw,-30vh) rotate(15deg) scale(1.2)}}
+@keyframes drift3{0%{transform:translate(0,0) rotate(-20deg) scale(1)}50%{transform:translate(-25vw,10vh) rotate(20deg) scale(1.3)}100%{transform:translate(10vw,-20vh) rotate(60deg) scale(.9)}}
+@keyframes drift4{0%{transform:translate(0,0) rotate(10deg)}50%{transform:translate(30vw,-20vh) rotate(-25deg) scale(1.2)}100%{transform:translate(50vw,-5vh) rotate(30deg)}}
+@keyframes drift5{0%{transform:translate(0,0) rotate(0)}50%{transform:translate(-30vw,25vh) rotate(40deg) scale(1.3)}100%{transform:translate(-50vw,40vh) rotate(-20deg)}}
+@keyframes wisp{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(-200px,-120px) rotate(8deg)}}
+</style>
+<div class="smoke" aria-hidden="true"><i class="s1"></i><i class="s2"></i><i class="s3"></i><i class="s4"></i><i class="s5"></i><i class="s6"></i></div>
+
+<!-- ============ HERO ============ -->
+<style>
+.hero{position:relative;height:100vh;height:100svh;min-height:560px;display:flex;flex-direction:column;overflow-x:clip}
+.nav{display:flex;justify-content:space-between;padding:1.5rem 1.5rem 0;position:relative;z-index:20}
+.nav a{font-weight:500;text-transform:uppercase;letter-spacing:.08em;font-size:.875rem;transition:opacity .2s}
+.nav a:hover{opacity:.7}
+.h1wrap{overflow:hidden;position:relative;z-index:1}
+.h1{font-weight:900;text-transform:uppercase;letter-spacing:-.03em;line-height:1;white-space:nowrap;width:100%;text-align:center;font-size:12.4vw;margin-top:1.5rem}
+.hero-bottom{margin-top:auto;display:flex;justify-content:space-between;align-items:flex-end;padding:0 1.5rem 1.75rem;position:relative;z-index:20;gap:16px}
+.tagline{font-weight:300;text-transform:uppercase;letter-spacing:.04em;line-height:1.25;font-size:clamp(.75rem,1.4vw,1.5rem);max-width:160px}
+.portrait{position:absolute;left:50%;bottom:0;transform:translateX(-50%);z-index:10;width:min(96vw,400px)}
+.portrait .mag{will-change:transform}
+.portrait img{width:100%;height:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.portrait img{-webkit-mask-image:linear-gradient(0deg,transparent 0,#000 22%);mask-image:linear-gradient(0deg,transparent 0,#000 22%)}
+@media(min-width:640px){
+  .nav{padding:2rem 2.5rem 0}.h1{font-size:13vw;margin-top:1rem}.tagline{max-width:220px}
+  .hero-bottom{padding:0 2.5rem 2rem}
+  .portrait{width:400px}
+}
+@media(min-width:768px){.nav a{font-size:1.125rem}.h1{font-size:13.6vw;margin-top:-1.25rem}.tagline{max-width:260px}.hero-bottom{padding-bottom:2.5rem}.portrait{width:440px}}
+@media(min-width:1024px){.nav a{font-size:1.4rem}.h1{font-size:14.2vw}.portrait{width:min(580px,44vw)}}
+</style>
+<header class="hero" id="top">
+  <nav class="nav fade" style="--y:-20px">
+    <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="h1wrap"><h1 class="h1 hero-heading fade" style="--delay:.15s;--y:40px">Hi, i&apos;m Joshua</h1></div>
+  <div class="portrait"><div class="fade" style="--delay:.6s"><div class="mag" id="magnet"><img src="assets/portrait.webp" alt="Joshua Vanbawihumhim" width="641" height="760"></div></div></div>
+  <div class="hero-bottom">
+    <p class="tagline fade" style="--delay:.35s;--y:20px">An aspiring AI &amp; data analyst turning data into things people can use</p>
+    <a class="btn-contact fade" style="--delay:.5s;--y:20px" href="#contact">Contact me</a>
+  </div>
+</header>
+
+<!-- ============ MARQUEE ============ -->
+<style>
+.marquee{padding:6rem 0 2.5rem;display:flex;flex-direction:column;gap:12px;overflow:hidden}
+.row{display:flex;gap:12px;width:max-content;will-change:transform}
+.tile{width:420px;height:270px;border-radius:16px;object-fit:cover;flex:none;background:#1a1a1a}
+.tile.contain{object-fit:contain;background:#fff;padding:8px}
+.tile.dark{object-fit:contain;background:#141414}
+@media(max-width:640px){.tile{width:300px;height:193px}}
+@media(min-width:640px){.marquee{padding-top:8rem}}@media(min-width:768px){.marquee{padding-top:10rem}}
+</style>
+<section class="marquee" id="marquee" aria-label="Screens from my projects">
+  <div class="row" id="row1"></div>
+  <div class="row" id="row2"></div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<style>
+.about{position:relative;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:5rem 1.25rem;gap:4rem;text-align:center}
+.about .block{display:flex;flex-direction:column;align-items:center;gap:2.5rem}
+.reveal{font-weight:500;line-height:1.6;max-width:600px;font-size:clamp(1rem,2vw,1.35rem)}
+.reveal .w{display:inline-block;white-space:pre}
+.reveal .c{opacity:.2;transition:opacity .15s linear}
+.orb{position:absolute;border-radius:50%;filter:blur(2px);pointer-events:none}
+.orb.a{width:clamp(90px,14vw,200px);aspect-ratio:1;top:6%;left:4%;background:radial-gradient(circle at 30% 30%,#e9d5ff,#7621B0 55%,#18011F)}
+.orb.b{width:clamp(60px,9vw,130px);aspect-ratio:1;bottom:10%;right:8%;background:radial-gradient(circle at 30% 30%,#ffd6b0,#BE4C00 55%,#2a0d00)}
+.orb.c{width:clamp(40px,5vw,70px);aspect-ratio:1;top:14%;right:12%;background:radial-gradient(circle at 30% 30%,#f5f8fa,#8a97a3 55%,#2a2f35)}
+.orb.d{width:clamp(50px,7vw,100px);aspect-ratio:1;bottom:14%;left:10%;background:radial-gradient(circle at 30% 30%,#ffc2f6,#B600A8 55%,#2b0028)}
+.facts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.facts span{border:1px solid var(--line);border-radius:999px;padding:6px 16px;font-weight:300;font-size:.95rem}
+@media(min-width:640px){.about{padding:5rem 2rem;gap:5rem}.about .block{gap:3.5rem}}
+@media(min-width:768px){.about{gap:6rem}.about .block{gap:4rem}}
+</style>
+<section class="about" id="about">
+  <div class="orb a fade" style="--x:-80px;--y:0px;--delay:.1s;--d:.9s"></div>
+  <div class="orb c fade" style="--x:80px;--y:0px;--delay:.15s;--d:.9s"></div>
+  <div class="orb d fade" style="--x:-80px;--y:0px;--delay:.25s;--d:.9s"></div>
+  <div class="orb b fade" style="--x:80px;--y:0px;--delay:.3s;--d:.9s"></div>
+  <div class="block">
+    <h2 class="big hero-heading fade" style="--y:40px">About me</h2>
+    <p class="reveal" id="reveal">I'm Joshua, an IT student in Berlin focused on AI and data analytics. I like building things end to end: cleaning data, training models, designing databases and shipping apps people can actually use. Now I'm looking for a working student role where I can learn fast and build real things. Let's build something together!</p>
+    <div class="facts fade"><span>📍 Berlin, Germany</span><span>IT student · MDH University</span><span>Open to Werkstudent roles</span></div>
+  </div>
+  <a class="btn-contact fade" href="#contact">Contact me</a>
+</section>
+
+<!-- ============ SKILLS (white) ============ -->
+<style>
+.skills{background:#fff;color:#0C0C0C;border-radius:40px;padding:5rem 1.25rem 6rem;margin:0 .5rem}
+.skills .big{color:#0C0C0C;margin-bottom:4rem}
+.list{max-width:64rem;margin:0 auto}
+.item{display:flex;gap:clamp(1rem,4vw,3.5rem);align-items:flex-start;padding:2rem 0;border-top:1px solid rgba(12,12,12,.15)}
+.item:last-child{border-bottom:1px solid rgba(12,12,12,.15)}
+.num{font-weight:900;font-size:clamp(3rem,10vw,140px);line-height:.85;flex:none;width:1.25em}
+.item h3{font-weight:500;text-transform:uppercase;font-size:clamp(1rem,2.2vw,2.1rem);line-height:1.15;margin-bottom:.5rem}
+.item p{font-weight:300;line-height:1.6;max-width:42rem;font-size:clamp(.9rem,1.6vw,1.2rem);opacity:.65}
+.tools{display:flex;flex-wrap:wrap;gap:6px;margin-top:.9rem}
+.tools span{font-size:.8rem;font-weight:500;border:1.5px solid rgba(12,12,12,.8);border-radius:999px;padding:2px 12px}
+@media(min-width:640px){.skills{border-radius:50px;padding:6rem 2rem 7rem;margin:0 1rem}.skills .big{margin-bottom:5rem}.item{padding:2.5rem 0}}
+@media(min-width:768px){.skills{border-radius:60px;padding:8rem 2.5rem 8rem}.skills .big{margin-bottom:7rem}.item{padding:3rem 0}}
+</style>
+<section class="skills" id="skills">
+  <h2 class="big fade" style="--y:40px">What I do</h2>
+  <div class="list" id="skillList"></div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<style>
+.projects{position:relative;z-index:10;padding:5rem 1rem 4rem}
+.projects .big{margin-bottom:3rem}
+.stack-wrap{height:auto}
+.slot:last-child{height:auto;padding-bottom:2rem}
+.slot{height:85vh;display:flex;align-items:flex-start;justify-content:center}
+.card{position:sticky;--st:6rem;width:100%;max-width:1200px;border:2px solid var(--ink);background:rgba(10,10,16,.82);-webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);border-radius:40px;padding:1rem;transform-origin:top center;will-change:transform}
+.ctop{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.5rem 1.25rem;padding:.5rem .75rem 1rem}
+.ctop .num{color:var(--ink);font-size:clamp(2.8rem,6vw,90px)}
+.ctitle{flex:1 1 220px}
+.cat{font-weight:300;text-transform:uppercase;letter-spacing:.15em;font-size:.8rem;opacity:.7}
+.ctitle h3{font-weight:600;text-transform:uppercase;font-size:clamp(1.4rem,3.2vw,2.8rem);line-height:1.05}
+.cbtns{display:flex;gap:8px;flex-wrap:wrap}
+.cdesc{padding:0 .75rem 1.25rem;font-weight:300;line-height:1.55;max-width:60rem;font-size:clamp(.92rem,1.4vw,1.1rem);opacity:.85}
+.cdesc b{font-weight:500;color:#fff}
+.media{display:grid;gap:12px;grid-template-columns:minmax(0,4fr) minmax(0,6fr)}
+.media .col{display:flex;flex-direction:column;gap:12px}
+.media img{width:100%;object-fit:cover;border-radius:28px;background:#161616}
+.media .i1{height:clamp(120px,12vw,190px)}
+.media .i2{height:clamp(150px,15vw,250px)}
+.media .tall{height:calc(clamp(120px,12vw,190px) + clamp(150px,15vw,250px) + 12px)}
+.media img.fit{object-fit:contain;background:#fff;padding:6px}
+.media img.top{object-position:top}
+.media.solo{grid-template-columns:minmax(0,6fr) minmax(0,4fr)}
+.stats{display:grid;gap:12px;grid-template-rows:repeat(2,1fr)}
+.stats div{border:1.5px solid var(--line);border-radius:28px;padding:1.1rem 1.25rem;display:flex;flex-direction:column;justify-content:center}
+.stats b{font-weight:800;font-size:clamp(1.6rem,3.6vw,3.2rem);line-height:1;color:#fff}
+.stats small{font-weight:300;font-size:.9rem;opacity:.7;margin-top:4px}
+@media(max-width:640px){.media,.media.solo{grid-template-columns:1fr}.media .tall{height:260px}.card{--st:4.5rem}}
+@media(min-width:640px){.projects{padding:6rem 2rem 5rem}.card{border-radius:50px;padding:1.5rem}.media img{border-radius:36px}.stats div{border-radius:36px}}
+@media(min-width:768px){.projects{padding:8rem 2.5rem 6rem}.card{--st:8rem;border-radius:60px;padding:2rem}.media img{border-radius:44px}.stats div{border-radius:44px}}
+</style>
+<section class="projects" id="projects">
+  <h2 class="big hero-heading fade" style="--y:40px">Projects</h2>
+  <div class="stack-wrap" id="stack"></div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<style>
+.contact{padding:6rem 1.25rem 3rem;text-align:center;display:flex;flex-direction:column;align-items:center;gap:2rem}
+.contact p{font-weight:300;max-width:34rem;font-size:clamp(1rem,1.8vw,1.25rem);line-height:1.6;opacity:.85}
+.contact .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.mail{font-weight:300;opacity:.7;font-size:.95rem;user-select:all}
+footer{padding:2rem 1.25rem 2.5rem;text-align:center;font-weight:300;font-size:.85rem;opacity:.5;border-top:1px solid var(--line)}
+</style>
+<section class="contact" id="contact">
+  <h2 class="big hero-heading fade" style="--y:40px">Let's talk</h2>
+  <p class="fade" style="--delay:.1s">I'm looking for a working student position in AI, data or software in Berlin. Send me a message, I usually reply the same day.</p>
+  <div class="links fade" style="--delay:.2s">
+    <a class="btn-contact" href="mailto:humjosh297@gmail.com">Email me</a>
+    <a class="btn-ghost" id="linkedin" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.3V9h3.4v1.6h.1c.5-.9 1.6-1.8 3.4-1.8 3.6 0 4.3 2.4 4.3 5.5v6.2zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.5V9h3.6v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg>LinkedIn</a>
+    <a class="btn-ghost" href="https://github.com/Joshhm45" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2c-3.3.7-4-1.6-4-1.6-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 .1-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.2-3.2-.1-.3-.5-1.5.1-3.2 0 0 1-.3 3.3 1.2a11.5 11.5 0 0 1 6 0C17.3 4.7 18.3 5 18.3 5c.7 1.7.3 2.9.1 3.2.8.8 1.2 1.9 1.2 3.2 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.3c0 .3.2.7.8.6A12 12 0 0 0 12 .5z"/></svg>GitHub</a>
+  </div>
+  <div class="mail">humjosh297@gmail.com</div>
+</section>
+<footer>© <span id="yr"></span> Joshua Vanbawihumhim · Berlin</footer>
+
+<script>
+{
+/* ✏️ EDIT HERE: paste your LinkedIn profile link between the quotes */
+const LINKEDIN = "https://www.linkedin.com/search/results/people/?keywords=Joshua%20Vanbawihumhim";
+
+const GH = "https://github.com/Joshhm45/";
+const ico = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+
+const skills = [
+  ["Machine Learning", "Training and comparing classic ML models, building features from images and explaining what the model learned.", ["scikit-learn","Random Forest","KNN","SHAP","NumPy"]],
+  ["Data Analysis", "Checking data quality, summarising large datasets and making charts that show what the numbers mean.", ["Python","pandas","Seaborn","Matplotlib","Excel"]],
+  ["Databases", "Designing relational schemas with keys and constraints, and writing SQL to answer real questions.", ["PostgreSQL","MySQL","Data modeling","Docker"]],
+  ["Web Development", "Front-ends that run in the browser and small back-ends that serve a model as an API.", ["HTML","CSS","JavaScript","Flask"]],
+  ["Apps & Tools", "Native Mac apps, version control and AI-assisted coding to ship faster.", ["Swift","SwiftUI","Git","Claude Code","Odoo"]]
+];
+
+const projects = [
+  { cat:"Machine learning · Live web app", name:"SnapTop", repo:"Top_Snap", live:"https://top-snap.netlify.app",
+    desc:"Snap or upload a photo of a top and SnapTop predicts the garment type, then shows the most similar items from an <b>H&amp;M catalog of 357 products</b>. It uses colour histograms and HOG shape features, a <b>Random Forest</b> classifier (chosen over Decision Tree and KNN) and cosine similarity to rank matches. Flask API, deployed on Netlify + Render.",
+    media:{type:"trio", i1:["top-predict.webp","Model predicting a shirt"], i2:["top-models.webp","Model comparison chart","fit"], tall:["top-results.webp","Similar shirts found by the model"]} },
+  { cat:"macOS app · Swift", name:"SkyCast", repo:"Sky_Cast",
+    desc:"A tiny weather app that lives in the Mac menu bar, next to the battery icon. Shows your local weather on launch, lets you <b>search any city</b>, switch <b>°C / °F</b>, see the \"feels like\" temperature, and set a default city. Built with <b>SwiftUI</b> and CoreLocation, using the free Open-Meteo API.",
+    media:{type:"trio", i1:["sky-crop.webp","SkyCast menu bar dropdown","top"], i2:["sky-feels.webp","Feels like temperature","top"], tall:["sky-panel.webp","SkyCast weather panel","top"]} },
+  { cat:"Web app · JavaScript", name:"PDF Editor", repo:"PDF-Editor",
+    desc:"A PDF editor that runs entirely in the browser, so <b>files never leave your computer</b>. Edit existing text with matching fonts, add text, images and signatures, draw, highlight and erase. When you save, the old text is truly removed from the file, not just covered.",
+    media:{type:"solo", img:["pdf-editor.webp","PDF Editor interface","top"], stats:[["100%","in the browser, nothing uploaded"],["8","tools: edit, text, draw, highlight, erase, image, sign, fonts"]]} },
+  { cat:"Database · PostgreSQL", name:"Recipe Portal", repo:"Recipe-Portal-Database",
+    desc:"A PostgreSQL database for a recipe portal with <b>5 tables</b>, primary and foreign keys, a bridge table for the many-to-many link between recipes and ingredients, and 15 example queries. Runs in Docker.",
+    media:{type:"solo", img:["recipe-er.webp","Entity-relationship diagram","fit"], stats:[["50","recipes from 10 cuisines"],["123","ingredients · 15 SQL queries"]]} },
+  { cat:"Data analysis · Python", name:"Diamonds EDA", repo:"Diamonds-Analysis",
+    desc:"Exploratory analysis of <b>53,940 diamonds</b>: checking structure and data quality, summary statistics, and charts that show how price relates to carat, cut, colour and clarity. Findings are written next to the code that produced them.",
+    media:{type:"trio", i1:["dia-price.webp","Distribution of price","dark"], i2:["dia-size.webp","Diamond size chart","dark"], tall:["dia-carat.webp","Carat vs price scatter plot","dark"]} }
+];
+
+const marqueeImgs = [
+  ["top-hero.webp"],["sky-panel.webp"],["recipe-er.webp","contain"],["dia-carat.webp","dark"],["top-results.webp"],["pdf-editor.webp"],
+  ["top-models.webp","contain"],["sky-feels.webp"],["dia-price.webp","dark"],["top-predict.webp"],["top-shap.webp","contain"],
+  ["sky-crop.webp"],["dia-size.webp","dark"],["top-results.webp"],["recipe-er.webp","contain"],["pdf-editor.webp"],["top-hero.webp"],["sky-panel.webp"]
+];
+
+/* ---------- render ---------- */
+document.getElementById('linkedin').href = LINKEDIN;
+document.getElementById('yr').textContent = new Date().getFullYear();
+
+const tile = ([f,c]) => `<img class="tile ${c||''}" src="assets/${f}" alt="" loading="lazy">`;
+const half = Math.ceil(marqueeImgs.length/2);
+const r1 = marqueeImgs.slice(0,half), r2 = marqueeImgs.slice(half);
+document.getElementById('row1').innerHTML = [...r1,...r1,...r1].map(tile).join('');
+document.getElementById('row2').innerHTML = [...r2,...r2,...r2].map(tile).join('');
+
+document.getElementById('skillList').innerHTML = skills.map((s,i)=>`
+  <div class="item fade" style="--delay:${i*.1}s">
+    <div class="num">0${i+1}</div>
+    <div><h3>${s[0]}</h3><p>${s[1]}</p><div class="tools">${s[2].map(t=>`<span>${t}</span>`).join('')}</div></div>
+  </div>`).join('');
+
+const im = (a,cls) => `<img class="${cls} ${a[2]||''}" src="assets/${a[0]}" alt="${a[1]}" loading="lazy">`;
+const mediaHTML = m => m.type==="trio"
+  ? `<div class="media"><div class="col">${im(m.i1,'i1')}${im(m.i2,'i2')}</div>${im(m.tall,'tall')}</div>`
+  : `<div class="media solo">${im(m.img,'tall')}<div class="stats">${m.stats.map(s=>`<div><b>${s[0]}</b><small>${s[1]}</small></div>`).join('')}</div></div>`;
+
+const n = projects.length;
+document.getElementById('stack').innerHTML = projects.map((p,i)=>`
+  <div class="slot"><article class="card" data-i="${i}" style="top:calc(var(--st,6rem) + ${i*28}px)">
+    <div class="ctop">
+      <div class="num">0${i+1}</div>
+      <div class="ctitle"><div class="cat">${p.cat}</div><h3>${p.name}</h3></div>
+      <div class="cbtns">
+        ${p.live?`<a class="btn-ghost" href="${p.live}" target="_blank" rel="noopener">Live app ${ico}</a>`:''}
+        <a class="btn-ghost" href="${GH+p.repo}" target="_blank" rel="noopener">Code ${ico}</a>
+      </div>
+    </div>
+    <p class="cdesc">${p.desc}</p>
+    ${mediaHTML(p.media)}
+  </article></div>`).join('');
+
+/* ---------- reveal text: split into chars ---------- */
+const rv = document.getElementById('reveal');
+const words = rv.textContent.split(/(\s+)/);
+rv.innerHTML = words.map(w => /^\s+$/.test(w) ? w : `<span class="w">${[...w].map(ch=>`<span class="c">${ch.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</span>`).join('')}</span>`).join('');
+const chars = rv.querySelectorAll('.c');
+
+/* ---------- fade-in on view ---------- */
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {rootMargin:'50px'});
+document.querySelectorAll('.fade').forEach(el => io.observe(el));
+
+/* ---------- magnet portrait ---------- */
+const mag = document.getElementById('magnet');
+const PAD = 150, STR = 3;
+window.addEventListener('mousemove', e => {
+  const r = mag.getBoundingClientRect();
+  const inside = e.clientX > r.left-PAD && e.clientX < r.right+PAD && e.clientY > r.top-PAD && e.clientY < r.bottom+PAD;
+  if (inside) {
+    const dx = (e.clientX - (r.left + r.width/2)) / STR, dy = (e.clientY - (r.top + r.height/2)) / STR;
+    mag.style.transition = 'transform 0.3s ease-out';
+    mag.style.transform = `translate3d(${dx}px,${dy}px,0)`;
+  } else {
+    mag.style.transition = 'transform 0.6s ease-in-out';
+    mag.style.transform = 'translate3d(0,0,0)';
+  }
+}, {passive:true});
+
+/* ---------- scroll effects ---------- */
+const mq = document.getElementById('marquee'), row1 = document.getElementById('row1'), row2 = document.getElementById('row2');
+const stack = document.getElementById('stack'), cards = [...document.querySelectorAll('.card')];
+const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+const clamp = (v,a,b) => Math.min(b, Math.max(a, v));
+let ticking = false;
+function onScroll(){
+  ticking = false;
+  const vh = innerHeight, y = scrollY;
+  // marquee
+  const off = (y - (mq.offsetTop) + vh) * 0.3;
+  row1.style.transform = `translateX(${off - 200 - 1400}px)`;
+  row2.style.transform = `translateX(${-(off - 200)}px)`;
+  // char reveal: start 0.8 → end 0.2
+  const r = rv.getBoundingClientRect();
+  const p = reduced ? 1 : clamp((vh*0.8 - r.top) / (vh*0.6 + r.height), 0, 1);
+  const N = chars.length;
+  chars.forEach((c,i) => { c.style.opacity = 0.2 + 0.8*clamp(p*N - i, 0, 1); });
+  // stacking cards
+  const sr = stack.getBoundingClientRect();
+  const sp = clamp(-sr.top / (sr.height - vh), 0, 1);
+  cards.forEach((c,i) => {
+    const target = 1 - (n - 1 - i) * 0.03;
+    const start = i / n;
+    const t = clamp((sp - start) / (1 - start), 0, 1);
+    c.style.transform = reduced ? '' : `scale(${1 - (1 - target) * t})`;
+  });
+}
+addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, {passive:true});
+addEventListener('resize', onScroll);
+onScroll();
+}
+</script>
+</body>
+</html>
