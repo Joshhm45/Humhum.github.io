@@ -231,19 +231,13 @@ const skills = [
   ["Data Analysis", "Checking data quality, summarising large datasets and making charts that show what the numbers mean.", ["Python","pandas","Seaborn","Matplotlib","Excel"]],
   ["Databases", "Designing relational schemas with keys and constraints, and writing SQL to answer real questions.", ["PostgreSQL","MySQL","Data modeling","Docker"]],
   ["Web Development", "Front-ends that run in the browser and small back-ends that serve a model as an API.", ["HTML","CSS","JavaScript","Flask"]],
-  ["Apps & Tools", "Native Mac apps, version control and AI-assisted coding to ship faster.", ["Swift","SwiftUI","Git","Claude Code","Odoo"]]
+  ["Tools", "Version control and AI-assisted coding to ship faster.", ["Git","GitHub","Claude Code","Odoo"]]
 ];
 
 const projects = [
   { cat:"Machine learning · Live web app", name:"SnapTop", repo:"Top_Snap", live:"https://top-snap.netlify.app",
     desc:"Snap or upload a photo of a top and SnapTop predicts the garment type, then shows the most similar items from an <b>H&amp;M catalog of 357 products</b>. It uses colour histograms and HOG shape features, a <b>Random Forest</b> classifier (chosen over Decision Tree and KNN) and cosine similarity to rank matches. Flask API, deployed on Netlify + Render.",
     media:{type:"trio", i1:["top-predict.webp","Model predicting a shirt"], i2:["top-models.webp","Model comparison chart","fit"], tall:["top-results.webp","Similar shirts found by the model"]} },
-  { cat:"macOS app · Swift", name:"SkyCast", repo:"Sky_Cast",
-    desc:"A tiny weather app that lives in the Mac menu bar, next to the battery icon. Shows your local weather on launch, lets you <b>search any city</b>, switch <b>°C / °F</b>, see the \"feels like\" temperature, and set a default city. Built with <b>SwiftUI</b> and CoreLocation, using the free Open-Meteo API.",
-    media:{type:"trio", i1:["sky-crop.webp","SkyCast menu bar dropdown","top"], i2:["sky-feels.webp","Feels like temperature","top"], tall:["sky-panel.webp","SkyCast weather panel","top"]} },
-  { cat:"Web app · JavaScript", name:"PDF Editor", repo:"PDF-Editor",
-    desc:"A PDF editor that runs entirely in the browser, so <b>files never leave your computer</b>. Edit existing text with matching fonts, add text, images and signatures, draw, highlight and erase. When you save, the old text is truly removed from the file, not just covered.",
-    media:{type:"solo", img:["pdf-editor.webp","PDF Editor interface","top"], stats:[["100%","in the browser, nothing uploaded"],["8","tools: edit, text, draw, highlight, erase, image, sign, fonts"]]} },
   { cat:"Database · PostgreSQL", name:"Recipe Portal", repo:"Recipe-Portal-Database",
     desc:"A PostgreSQL database for a recipe portal with <b>5 tables</b>, primary and foreign keys, a bridge table for the many-to-many link between recipes and ingredients, and 15 example queries. Runs in Docker.",
     media:{type:"solo", img:["recipe-er.webp","Entity-relationship diagram","fit"], stats:[["50","recipes from 10 cuisines"],["123","ingredients · 15 SQL queries"]]} },
@@ -253,9 +247,9 @@ const projects = [
 ];
 
 const marqueeImgs = [
-  ["top-hero.webp"],["sky-panel.webp"],["recipe-er.webp","contain"],["dia-carat.webp","dark"],["top-results.webp"],["pdf-editor.webp"],
-  ["top-models.webp","contain"],["sky-feels.webp"],["dia-price.webp","dark"],["top-predict.webp"],["top-shap.webp","contain"],
-  ["sky-crop.webp"],["dia-size.webp","dark"],["top-results.webp"],["recipe-er.webp","contain"],["pdf-editor.webp"],["top-hero.webp"],["sky-panel.webp"]
+  ["top-hero.webp"],["dia-price.webp","dark"],["recipe-er.webp","contain"],["dia-carat.webp","dark"],["top-results.webp"],["top-predict.webp"],
+  ["top-models.webp","contain"],["dia-size.webp","dark"],["dia-price.webp","dark"],["top-predict.webp"],["top-shap.webp","contain"],
+  ["top-shap.webp","contain"],["dia-size.webp","dark"],["top-results.webp"],["recipe-er.webp","contain"],["top-models.webp","contain"],["top-hero.webp"],["dia-carat.webp","dark"]
 ];
 
 /* ---------- render ---------- */
