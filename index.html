@@ -227,7 +227,7 @@ const GH = "https://github.com/Joshhm45/";
 const ico = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7M8 7h9v9"/></svg>';
 
 const skills = [
-  ["Machine Learning", "Training and comparing classic ML models, building features from images and explaining what the model learned.", ["scikit-learn","Random Forest","KNN","SHAP","NumPy"]],
+  ["Machine Learning & NLP", "Training and comparing ML models, building features from text and fine-tuning transformers for a low-resource language.", ["scikit-learn","fastText","Hugging Face","XLM-R","NumPy"]],
   ["Data Analysis", "Checking data quality, summarising large datasets and making charts that show what the numbers mean.", ["Python","pandas","Seaborn","Matplotlib","Excel"]],
   ["Databases", "Designing relational schemas with keys and constraints, and writing SQL to answer real questions.", ["PostgreSQL","MySQL","Data modeling","Docker"]],
   ["Web Development", "Front-ends that run in the browser and small back-ends that serve a model as an API.", ["HTML","CSS","JavaScript","Flask"]],
@@ -235,9 +235,9 @@ const skills = [
 ];
 
 const projects = [
-  { cat:"Machine learning · Live web app", name:"SnapTop", repo:"Top_Snap", live:"https://top-snap.netlify.app",
-    desc:"Snap or upload a photo of a top and SnapTop predicts the garment type, then shows the most similar items from an <b>H&amp;M catalog of 357 products</b>. It uses colour histograms and HOG shape features, a <b>Random Forest</b> classifier (chosen over Decision Tree and KNN) and cosine similarity to rank matches. Flask API, deployed on Netlify + Render.",
-    media:{type:"trio", i1:["top-predict.webp","Model predicting a shirt"], i2:["top-models.webp","Model comparison chart","fit"], tall:["top-results.webp","Similar shirts found by the model"]} },
+  { cat:"NLP · Low-resource language · Live web app", name:"Falam NLP Toolkit", repo:"falam-nlp-toolkit", live:"https://falamnlptoolkit.streamlit.app",
+    desc:"The first <b>stop word list</b> and <b>news topic classifier</b> for Falam Chin, my native language, built from 2.8M words of web text. I compared frequency, entropy, neighbor-diversity features and <b>fastText embeddings</b> against labels from 3 native speakers: the best model reaches <b>84% accuracy</b> vs. a 57% baseline. The topic classifier (TF-IDF + logistic regression) scores about 91% macro-F1, around 20 points above a fine-tuned <b>XLM-R</b> transformer. Streamlit app, stop words published on Hugging Face.",
+    media:{type:"trio", i1:["falam-xlmr.webp","TF-IDF beats XLM-R on Falam topic classification","fit"], i2:["falam-methods.webp","Stop word method comparison chart","fit"], tall:["falam-topics.webp","Top words the topic classifier uses per topic","fit"]} },
   { cat:"Database · PostgreSQL", name:"Recipe Portal", repo:"Recipe-Portal-Database",
     desc:"A PostgreSQL database for a recipe portal with <b>5 tables</b>, primary and foreign keys, a bridge table for the many-to-many link between recipes and ingredients, and 15 example queries. Runs in Docker.",
     media:{type:"solo", img:["recipe-er.webp","Entity-relationship diagram","fit"], stats:[["50","recipes from 10 cuisines"],["123","ingredients · 15 SQL queries"]]} },
@@ -247,9 +247,9 @@ const projects = [
 ];
 
 const marqueeImgs = [
-  ["top-hero.webp"],["dia-price.webp","dark"],["recipe-er.webp","contain"],["dia-carat.webp","dark"],["top-results.webp"],["top-predict.webp"],
-  ["top-models.webp","contain"],["dia-size.webp","dark"],["dia-price.webp","dark"],["top-predict.webp"],["top-shap.webp","contain"],
-  ["top-shap.webp","contain"],["dia-size.webp","dark"],["top-results.webp"],["recipe-er.webp","contain"],["top-models.webp","contain"],["top-hero.webp"],["dia-carat.webp","dark"]
+  ["falam-methods.webp","contain"],["dia-price.webp","dark"],["recipe-er.webp","contain"],["dia-carat.webp","dark"],["falam-topics.webp","contain"],["falam-neighbors.webp","contain"],
+  ["dia-size.webp","dark"],["falam-xlmr.webp","contain"],["dia-price.webp","dark"],["falam-methods.webp","contain"],["falam-neighbors.webp","contain"],
+  ["falam-topics.webp","contain"],["dia-size.webp","dark"],["falam-methods.webp","contain"],["recipe-er.webp","contain"],["falam-neighbors.webp","contain"],["dia-carat.webp","dark"],["falam-topics.webp","contain"]
 ];
 
 /* ---------- render ---------- */
